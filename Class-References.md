@@ -5,7 +5,8 @@ List GameObject\
 List rendable - objects for camera rendering\
 Camera - main rendering camera\
 Light - light sources\
-UI - elements for ui rendering
+UI - elements for ui rendering\
+_Methods_
 
 * **GameObject**\
 Contains node Hierarchy tree information\
