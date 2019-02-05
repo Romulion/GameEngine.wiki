@@ -5,7 +5,7 @@ List GameObject\
 List rendable - objects for camera rendering\
 Camera - main rendering camera\
 Light - light sources\
-UI - elements for ui rendering\
+UI - elements for ui rendering
 
 * **GameObject**\
 Contains node Hierarchy tree information\
@@ -16,10 +16,9 @@ _Contains_\
 Object Name\
 Transformation position\
 GameObject parent = link to parent (root object for objects without parent)\
-List<GameObject> childs = link to childs\
-
+List<GameObject> childs = link to childs
 
 * **Transformation**\
 Contain and perform object transformation\
 localTransform - writeble local transformation matrix\
-globalTransform - readonly; recalculated on local change; used in rendering\
+globalTransform - readonly; recalculated on local change; used in rendering
