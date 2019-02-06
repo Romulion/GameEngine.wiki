@@ -23,3 +23,12 @@ List<GameObject> childs = link to childs
 Contain and perform object transformation\
 localTransform - writeble local transformation matrix\
 globalTransform - readonly; recalculated on local change; used in rendering
+
+* **Camera**\
+Represent rendering perspective\
+Inherit GameObject
+Contain projection type\
+Render resolution\
+projection matrix\
+viev matrix
+
