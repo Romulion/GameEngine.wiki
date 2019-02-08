@@ -26,7 +26,9 @@ globalTransform - readonly; recalculated on local change; used in rendering
 
 * **Camera**\
 Represent rendering perspective\
-Inherit GameObject
+Used to render scene\
+Inherit GameObject\
+Only one can by main(ontput to display)\
 Contain projection type\
 Render resolution\
 projection matrix\
