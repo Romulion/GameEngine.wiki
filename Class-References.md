@@ -32,3 +32,27 @@ Render resolution\
 projection matrix\
 viev matrix
 
+* **Logger**
+desc 
+designed to log internas processes
+log file cleared on start if Output.File choosen
+
+static constructor instalize class
+non static constructor used for creating modules instances
+
+Output [Console File None]
+levels [3.info(Debug) 2.warning 1.error 0.critical]
+All data storage in array <LogEntry> where LogEntry { sender, time, severenety, message, from }
+
+log = new Logger(sender);
+usage
+log.Info
+log.Warning
+log.Error(message,from);
+log.Critical
+
+* **Settings**
+singleton class
+require ini-parser to parse ini config
+program contain default config file 
+uses external config for custom settings
