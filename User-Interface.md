@@ -37,5 +37,5 @@ ui1.GetTransform.anchorMin = new Vector2(0f, 1f);
 ui1.GetTransform.offsetMax = new Vector2(130, 0);
 ui1.GetTransform.offsetMin = new Vector2(0, -200);
 var button1 = (ButtonComponent)ui1.AddComponent<ButtonComponent>();
-ui.SetParent(ui0);
+ui1.SetParent(ui0);
 ```
