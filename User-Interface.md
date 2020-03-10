@@ -19,3 +19,23 @@ Available following Interactable Components:
 Available following non Interactable Components:
 * **RawImage** - Image Drawing component
 * **UIMaskComponent** - Stencil mask that restrict child drawing area. If mask is placed as child to another mask, it will override parent mask area
+
+Example:
+```C#
+var canvas = (Canvas)Node.AddComponent<Canvas>();
+var ui0 = new UIElement();
+ui0.GetTransform.anchorMax = new Vector2(0f, 1f);
+ui0.GetTransform.anchorMin = new Vector2(0f, 1f);
+ui0.GetTransform.offsetMax = new Vector2(400, 0);
+ui0.GetTransform.offsetMin = new Vector2(0, -400);
+canvas.Root = ui0;
+canvas.AddObject(ui0);
+
+var ui1 = new UIElement();
+ui1.GetTransform.anchorMax = new Vector2(0f, 1f);
+ui1.GetTransform.anchorMin = new Vector2(0f, 1f);
+ui1.GetTransform.offsetMax = new Vector2(130, 0);
+ui1.GetTransform.offsetMin = new Vector2(0, -200);
+var button1 = (ButtonComponent)ui1.AddComponent<ButtonComponent>();
+ui.SetParent(ui0);
+```
